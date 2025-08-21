@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 精细化默认文字颜色与背景 */
+:root {
+  color-scheme: light;
+}
+html, body {
+  @apply bg-zinc-50 text-zinc-900;
+}
